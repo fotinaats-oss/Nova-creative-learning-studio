@@ -1,0 +1,391 @@
+/* =================================
+   NOVA CREATIVE LEARNING STUDIO
+   Main CSS Stylesheet
+================================= */
+
+/* GENERAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5ed;
+    color: #252525;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+header {
+    background-color: #f8f5ed;
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd8cc;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #a5c957;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #91b83e;
+}
+
+
+/* HOME HERO SECTION */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 0;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #91b83e;
+}
+
+.hero-text p {
+    font-size: 17px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    width: 45%;
+    height: 350px;
+    background: linear-gradient(
+        135deg,
+        #b6d779,
+        #f2b99e
+    );
+    border-radius: 50% 20% 50% 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-image h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: #252525;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background-color: #a5c957;
+    color: #252525;
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #8eae43;
+    transform: translateY(-3px);
+}
+
+
+/* INTRODUCTION SECTION */
+
+.intro {
+    text-align: center;
+    padding: 70px 0;
+}
+
+.intro h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+}
+
+
+/* FEATURE CARDS */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 50px 0 80px;
+}
+
+.feature-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #789d35;
+}
+
+.feature-card p {
+    color: #666;
+}
+
+
+/* PAGE TITLES */
+
+.page-title {
+    text-align: center;
+    padding: 70px 0 40px;
+}
+
+.page-title h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.page-title p {
+    color: #777;
+}
+
+
+/* ABOUT PAGE */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 40px 0 80px;
+}
+
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.about-box {
+    background-color: #dcebbd;
+    padding: 45px;
+    border-radius: 15px;
+}
+
+.about-box h2 {
+    font-size: 28px;
+}
+
+.values {
+    text-align: center;
+    padding: 40px 0 80px;
+}
+
+.values h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.values-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.values-list span {
+    background-color: #f2b99e;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+
+/* CONTACT PAGE */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 40px 0 80px;
+}.contact-info h2,
+.contact-form h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #a5c957;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #252525;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content,
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .page-title h1 {
+        font-size: 35px;
+    }
+}
